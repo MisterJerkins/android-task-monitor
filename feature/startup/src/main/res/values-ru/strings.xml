@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="startup_title">Автозапуск</string>
+    <string name="startup_loading">Ищем приложения</string>
+    <string name="startup_what">Приложения, которые запускаются с телефоном</string>
+    <string name="startup_what_closed">Android вызывает эти приложения после каждого включения. Чтобы отключать их здесь, подключите root или Shizuku. Касание открывает настройки приложения.</string>
+    <string name="startup_what_shizuku">Shizuku не умеет отключать один запуск. Выключатель запрещает всю работу без окна, поэтому сообщения такого приложения могут опаздывать. Старые приложения могут запускаться всё равно.</string>
+    <string name="startup_what_root">Выключатель отменяет только запуск. Когда вы откроете приложение, оно работает как обычно. Некоторые приложения включают себя обратно.</string>
+    <string name="startup_connect">Подключить</string>
+    <string name="startup_maker">У этого телефона есть свой список</string>
+    <string name="startup_maker_details">Производитель тоже решает, каким приложениям можно запускаться самим. Другим приложениям этот список не виден.</string>
+    <string name="startup_mine">Мои</string>
+    <string name="startup_system">Системные</string>
+    <string name="startup_empty">Таких приложений нет</string>
+    <string name="startup_on">Запускается с телефоном</string>
+    <string name="startup_off">Не запускается</string>
+    <string name="startup_restore">Включить всё обратно</string>
+    <string name="startup_turn_off">Отключить</string>
+    <string name="startup_ask_system">Отключить запуск «%1$s»?</string>
+    <string name="startup_ask_system_details">Это часть системы. Могут перестать работать будильник, звонки или обновления. Включить обратно можно здесь же.</string>
+    <string name="startup_done_on">%1$s: будет запускаться с телефоном</string>
+    <string name="startup_done_off">%1$s: не будет запускаться с телефоном</string>
+    <string name="startup_refused">%1$s: система отказала (%2$s)</string>
+    <string name="startup_no_access">Root или Shizuku не отвечает. Подключите его снова в настройках.</string>
+</resources>

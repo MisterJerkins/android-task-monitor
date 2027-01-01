@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_per_second">%1$s/s</string>
+    <string name="ui_gigahertz">%1$s GHz</string>
+    <string name="ui_megahertz">%1$s MHz</string>
+    <string name="ui_watts">%1$s W</string>
+    <string name="ui_volts">%1$s V</string>
+    <string name="ui_amperes">%1$s A</string>
+    <string name="ui_milliamperes">%1$s mA</string>
+    <string name="ui_celsius">%1$s °C</string>
+    <string name="ui_days">%1$s d</string>
+    <string name="ui_hours">%1$s h</string>
+    <string name="ui_minutes">%1$s min</string>
+    <string name="ui_seconds">%1$s s</string>
+    <string name="ui_settings">Settings</string>
+
+    <!-- What a program of Android is for. It stands beside its name. -->
+    <string name="ui_kernel">Linux kernel</string>
+    <string name="ui_other_user">user %1$d</string>
+    <string name="ui_purpose_system_server">heart of Android</string>
+    <string name="ui_purpose_surfaceflinger">draws the screen</string>
+    <string name="ui_purpose_zygote">starts apps</string>
+    <string name="ui_purpose_init">the first process</string>
+    <string name="ui_purpose_audioserver">sound</string>
+    <string name="ui_purpose_cameraserver">cameras</string>
+    <string name="ui_purpose_media">video and music</string>
+    <string name="ui_purpose_netd">network</string>
+    <string name="ui_purpose_vold">storages and encryption</string>
+    <string name="ui_purpose_installd">installs apps</string>
+    <string name="ui_purpose_logd">system log</string>
+    <string name="ui_purpose_lmkd">frees memory</string>
+    <string name="ui_purpose_servicemanager">connects parts of Android</string>
+    <string name="ui_purpose_adbd">USB debugging</string>
+    <string name="ui_purpose_keystore">keys and screen lock</string>
+    <string name="ui_purpose_rild">mobile network</string>
+    <string name="ui_purpose_wifi">Wi-Fi</string>
+    <string name="ui_purpose_webview">pages inside apps</string>
+</resources>

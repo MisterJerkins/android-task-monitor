@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="processes_title">Processes</string>
+    <string name="processes_loading">Looking at the processes</string>
+    <string name="processes_search">Search</string>
+    <string name="processes_search_hint">Name, package or PID</string>
+    <string name="processes_nothing_found">Nothing found</string>
+    <string name="processes_pause">Pause the numbers</string>
+    <string name="processes_resume">Go on</string>
+    <string name="processes_paused">Paused</string>
+    <plurals name="processes_count">
+        <item quantity="one">%d process</item>
+        <item quantity="other">%d processes</item>
+    </plurals>
+    <plurals name="processes_threads">
+        <item quantity="one">%d thread</item>
+        <item quantity="other">%d threads</item>
+    </plurals>
+
+    <string name="processes_name">Name</string>
+    <string name="processes_cpu">CPU</string>
+    <string name="processes_memory">Memory</string>
+    <string name="processes_disk">Disk</string>
+    <string name="processes_unknown" translatable="false">—</string>
+    <string name="processes_descending">largest first</string>
+    <string name="processes_ascending">smallest first</string>
+    <string name="processes_unfold">Show processes of %1$s</string>
+    <string name="processes_fold">Hide processes of %1$s</string>
+
+    <string name="processes_category_apps">Apps · %1$d</string>
+    <string name="processes_category_background">Background · %1$d</string>
+    <string name="processes_category_system">System · %1$d</string>
+
+    <string name="processes_own_only">Only this app is visible</string>
+    <string name="processes_own_only_details">Android hides the processes of other apps. Connect Shizuku or root to see and stop them.</string>
+    <string name="processes_hidden_from_shizuku">This firmware hides processes even from Shizuku. In the developer options of Android look for a switch that limits USB debugging and turn it off, or use root.</string>
+    <string name="processes_choose">Choose a process</string>
+    <string name="processes_choose_details">Its numbers and everything you can do with it appear here.</string>
+    <string name="processes_names_hidden">Names of apps are hidden</string>
+    <string name="processes_names_hidden_details">This phone asks for one more permission before it shows other apps by their names.</string>
+    <string name="processes_names_allow">Show the names</string>
+    <string name="processes_connect">Connect</string>
+
+    <string name="processes_app">App</string>
+    <string name="processes_process">Process</string>
+    <string name="processes_pid">PID %1$d</string>
+    <string name="processes_gone">%1$s is not running</string>
+    <string name="processes_gone_details">It has ended or was stopped. Android may start it again when it is needed.</string>
+    <string name="processes_not_running_details">Nothing of it is in the memory now. Its numbers appear here as soon as it starts.</string>
+    <string name="processes_maybe_running">%1$s may be running</string>
+    <string name="processes_hidden_details">Android hides the processes of other apps, so nobody can tell. Connect Shizuku or root to see them.</string>
+    <string name="processes_nameless_details">This phone does not show apps by their names yet, so none of the processes can be recognized. Allow it above the list of processes.</string>
+    <string name="processes_unclear_details">This app shares its number in Android with others. Some of their processes run now, but nothing tells whose they are.</string>
+    <string name="processes_sharing">It may belong to several apps</string>
+    <string name="processes_sharing_details">These apps share one number in Android, and the process may serve any of them: %1$s. So none of them can be stopped from here.</string>
+    <string name="processes_to_list">Back to the list</string>
+    <string name="processes_is_paused">Paused</string>
+    <string name="processes_is_paused_details">It keeps its memory but does nothing until you let it go on. If you open it now, Android may close it.</string>
+
+    <string name="processes_state_paused">Paused</string>
+    <string name="processes_state_on_screen">On the screen</string>
+    <string name="processes_state_noticeable">At work with a notification</string>
+    <string name="processes_state_working">Works in the background</string>
+    <string name="processes_state_waiting">Waits in the memory</string>
+    <string name="processes_state_system">Part of the system</string>
+
+    <string name="processes_action_open">Open</string>
+    <string name="processes_action_stop">Stop</string>
+    <string name="processes_action_end">End process</string>
+    <string name="processes_action_end_tree">End process tree</string>
+    <string name="processes_action_pause">Pause</string>
+    <string name="processes_action_resume">Go on</string>
+    <string name="processes_action_priority">Priority</string>
+    <string name="processes_action_limit">Limit in background</string>
+    <string name="processes_action_allow">Allow in background</string>
+    <string name="processes_action_settings">Android settings</string>
+
+    <string name="processes_priority_high">High</string>
+    <string name="processes_priority_above">Above normal</string>
+    <string name="processes_priority_normal">Normal</string>
+    <string name="processes_priority_below">Below normal</string>
+    <string name="processes_priority_low">Low</string>
+    <string name="processes_priority_details">Who gets the processor first when there is not enough for all. It lasts until the process ends, and Android may change it when the app is opened.</string>
+
+    <string name="processes_ask_stop">Stop “%1$s”?</string>
+    <string name="processes_ask_tree">Stop “%1$s” and everything it has started, %2$d in all?</string>
+    <string name="processes_ask_pause">Pause “%1$s”?</string>
+    <string name="processes_danger_none">What it has not saved is lost.</string>
+    <string name="processes_danger_system">This is a part of the system. Android usually starts it again, but something may not work until the phone restarts.</string>
+    <string name="processes_danger_pause">This is a part of the system. What it does stands still until you let it go on. If that takes long, Android may restart.</string>
+    <string name="processes_danger_shell">The screen, calls or the keyboard may go away for a moment. Save your work in other apps first.</string>
+    <string name="processes_danger_restart">Android cannot live without it. The phone restarts at once, and everything that is not saved is lost.</string>
+    <string name="processes_consent">I have saved everything</string>
+    <string name="processes_confirm_stop">Stop</string>
+    <string name="processes_confirm_restart">Restart the phone</string>
+
+    <string name="processes_no_access">Root or Shizuku does not answer. Connect it again in the settings.</string>
+    <string name="processes_not_opened">%1$s cannot be opened from here</string>
+    <string name="processes_protected">Android does not let “%1$s” stop</string>
+    <string name="processes_refused">%1$s: the system has refused (%2$s)</string>
+    <string name="processes_done_stopped">%1$s has stopped</string>
+    <string name="processes_done_paused">%1$s is paused</string>
+    <string name="processes_done_resumed">%1$s goes on</string>
+    <string name="processes_done_priority">%1$s has another priority</string>
+    <string name="processes_done_limited">%1$s is limited in the background</string>
+    <string name="processes_done_allowed">%1$s may work in the background</string>
+
+    <string name="processes_more_with_root">More with root</string>
+    <string name="processes_more_than_shizuku">Shizuku stops whole apps. Root can also end single processes, pause them, change their priority and show their work with the storage.</string>
+
+    <string name="processes_fact_disk">Disk now</string>
+    <string name="processes_fact_age">Runs for</string>
+    <string name="processes_fact_cpu_time">Processor time</string>
+    <string name="processes_fact_threads">Threads</string>
+    <string name="processes_fact_fair_memory">Memory with its share (PSS)</string>
+    <string name="processes_fact_resident_memory">All in RAM (RSS)</string>
+    <string name="processes_fact_swapped">Swapped out</string>
+    <string name="processes_fact_read">Read in all</string>
+    <string name="processes_fact_written">Written in all</string>
+    <string name="processes_fact_files">Open files</string>
+    <string name="processes_fact_frozen">Frozen by Android</string>
+    <string name="processes_yes">Yes</string>
+    <string name="processes_no">No</string>
+
+    <string name="processes_started_by">Started by</string>
+    <string name="processes_has_started">Has started</string>
+    <string name="processes_services">Services</string>
+    <string name="processes_service_front">Works with a notification</string>
+    <string name="processes_service_back">Works in the background</string>
+    <string name="processes_service_stop">Stop %1$s</string>
+    <string name="processes_details">Details</string>
+    <string name="processes_command">Command line</string>
+    <string name="processes_program">Program</string>
+    <string name="processes_security">SELinux</string>
+</resources>

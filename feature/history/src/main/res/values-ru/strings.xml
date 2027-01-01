@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_title">История</string>
+    <string name="history_since">С %1$s</string>
+    <string name="history_since_wifi">С %1$s · трафик только по Wi-Fi</string>
+    <string name="history_today">Сегодня</string>
+    <string name="history_week">7 дней</string>
+    <string name="history_month">30 дней</string>
+    <string name="history_by_time">Сортировать по времени</string>
+    <string name="history_by_traffic">Сортировать по трафику</string>
+    <string name="history_traffic">Трафик %1$s</string>
+    <string name="history_time">На экране %1$s</string>
+    <string name="history_loading">Читаем историю</string>
+    <string name="history_empty">Пока ничего нет</string>
+    <string name="history_removed">Удалённые приложения</string>
+    <string name="history_tethering">Раздача другим устройствам</string>
+    <string name="history_system">Android</string>
+    <string name="history_unknown">Другие приложения</string>
+    <string name="history_access">Сколько времени и трафика</string>
+    <string name="history_access_details">Android записывает, сколько было открыто каждое приложение и сколько данных оно передало. Чтобы увидеть это, дайте Task Monitor «Доступ к истории использования». Из телефона ничего не уходит.</string>
+    <string name="history_access_easy">Android записывает, сколько было открыто каждое приложение и сколько данных оно передало. Одно касание откроет это здесь. Из телефона ничего не уходит.</string>
+    <string name="history_open_settings">Открыть настройки</string>
+    <string name="history_allow">Показать историю</string>
+</resources>

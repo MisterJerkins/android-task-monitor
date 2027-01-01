@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background_start">#3E3C5C</color>
+    <color name="ic_launcher_background_end">#312F4B</color>
+    <color name="ic_launcher_tile">#8C88B4</color>
+    <color name="ic_launcher_pulse">#ECEAF8</color>
+</resources>

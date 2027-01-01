@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="processes_title">Процессы</string>
+    <string name="processes_loading">Смотрим на процессы</string>
+    <string name="processes_search">Поиск</string>
+    <string name="processes_search_hint">Имя, пакет или PID</string>
+    <string name="processes_nothing_found">Ничего не найдено</string>
+    <string name="processes_pause">Остановить цифры</string>
+    <string name="processes_resume">Продолжить</string>
+    <string name="processes_paused">Пауза</string>
+    <plurals name="processes_count">
+        <item quantity="one">%d процесс</item>
+        <item quantity="few">%d процесса</item>
+        <item quantity="many">%d процессов</item>
+        <item quantity="other">%d процесса</item>
+    </plurals>
+    <plurals name="processes_threads">
+        <item quantity="one">%d поток</item>
+        <item quantity="few">%d потока</item>
+        <item quantity="many">%d потоков</item>
+        <item quantity="other">%d потока</item>
+    </plurals>
+
+    <string name="processes_name">Имя</string>
+    <string name="processes_cpu">ЦП</string>
+    <string name="processes_memory">Память</string>
+    <string name="processes_disk">Диск</string>
+    <string name="processes_descending">сначала большие</string>
+    <string name="processes_ascending">сначала маленькие</string>
+    <string name="processes_unfold">Показать процессы: %1$s</string>
+    <string name="processes_fold">Скрыть процессы: %1$s</string>
+
+    <string name="processes_category_apps">Приложения · %1$d</string>
+    <string name="processes_category_background">Фоновые · %1$d</string>
+    <string name="processes_category_system">Системные · %1$d</string>
+
+    <string name="processes_own_only">Видно только это приложение</string>
+    <string name="processes_own_only_details">Android прячет процессы других приложений. Подключите Shizuku или root, чтобы видеть и останавливать их.</string>
+    <string name="processes_hidden_from_shizuku">Эта прошивка прячет процессы даже от Shizuku. Найдите в параметрах разработчика Android выключатель, который ограничивает отладку по USB, и отключите его, или используйте root.</string>
+    <string name="processes_choose">Выберите процесс</string>
+    <string name="processes_choose_details">Здесь появятся его показатели и всё, что с ним можно сделать.</string>
+    <string name="processes_names_hidden">Имена приложений скрыты</string>
+    <string name="processes_names_hidden_details">Этот телефон просит ещё одно разрешение, прежде чем показать другие приложения по именам.</string>
+    <string name="processes_names_allow">Показать имена</string>
+    <string name="processes_connect">Подключить</string>
+
+    <string name="processes_app">Приложение</string>
+    <string name="processes_process">Процесс</string>
+    <string name="processes_pid">PID %1$d</string>
+    <string name="processes_gone">%1$s: не запущено</string>
+    <string name="processes_gone_details">Оно завершилось или его остановили. Android может запустить его снова, когда понадобится.</string>
+    <string name="processes_not_running_details">Сейчас его нет в памяти. Как только оно запустится, здесь появятся цифры.</string>
+    <string name="processes_maybe_running">%1$s: возможно, запущено</string>
+    <string name="processes_hidden_details">Android прячет процессы других приложений, поэтому точно не узнать. Подключите Shizuku или root, чтобы их увидеть.</string>
+    <string name="processes_nameless_details">Этот телефон ещё не показывает приложения по именам, поэтому процессы не узнать. Разрешить это можно над списком процессов.</string>
+    <string name="processes_unclear_details">У этого приложения общий номер в Android с другими. Некоторые их процессы сейчас работают, но ничто не говорит, чьи они.</string>
+    <string name="processes_sharing">Может принадлежать нескольким приложениям</string>
+    <string name="processes_sharing_details">У этих приложений один номер в Android, и процесс может работать на любое из них: %1$s. Поэтому остановить их отсюда нельзя.</string>
+    <string name="processes_to_list">К списку</string>
+    <string name="processes_is_paused">На паузе</string>
+    <string name="processes_is_paused_details">Оно держит свою память, но ничего не делает, пока вы не разрешите продолжить. Если открыть его сейчас, Android может его закрыть.</string>
+
+    <string name="processes_state_paused">На паузе</string>
+    <string name="processes_state_on_screen">На экране</string>
+    <string name="processes_state_noticeable">Работает с уведомлением</string>
+    <string name="processes_state_working">Работает в фоне</string>
+    <string name="processes_state_waiting">Ждёт в памяти</string>
+    <string name="processes_state_system">Часть системы</string>
+
+    <string name="processes_action_open">Открыть</string>
+    <string name="processes_action_stop">Остановить</string>
+    <string name="processes_action_end">Завершить процесс</string>
+    <string name="processes_action_end_tree">Завершить дерево</string>
+    <string name="processes_action_pause">Пауза</string>
+    <string name="processes_action_resume">Продолжить</string>
+    <string name="processes_action_priority">Приоритет</string>
+    <string name="processes_action_limit">Ограничить в фоне</string>
+    <string name="processes_action_allow">Разрешить в фоне</string>
+    <string name="processes_action_settings">Настройки Android</string>
+
+    <string name="processes_priority_high">Высокий</string>
+    <string name="processes_priority_above">Выше обычного</string>
+    <string name="processes_priority_normal">Обычный</string>
+    <string name="processes_priority_below">Ниже обычного</string>
+    <string name="processes_priority_low">Низкий</string>
+    <string name="processes_priority_details">Кто получает процессор первым, когда на всех не хватает. Действует, пока процесс не завершится, а при открытии приложения Android может поменять его сам.</string>
+
+    <string name="processes_ask_stop">Остановить «%1$s»?</string>
+    <string name="processes_ask_tree">Остановить «%1$s» и всё, что оно запустило, всего %2$d?</string>
+    <string name="processes_ask_pause">Поставить «%1$s» на паузу?</string>
+    <string name="processes_danger_none">Всё, что оно не сохранило, пропадёт.</string>
+    <string name="processes_danger_system">Это часть системы. Обычно Android запускает её снова, но что-то может не работать до перезагрузки телефона.</string>
+    <string name="processes_danger_pause">Это часть системы. Всё, что она делает, замрёт, пока вы не разрешите продолжить. Если это затянется, Android может перезапуститься.</string>
+    <string name="processes_danger_shell">Экран, звонки или клавиатура могут ненадолго пропасть. Сначала сохраните работу в других приложениях.</string>
+    <string name="processes_danger_restart">Без этого Android не может работать. Телефон сразу перезагрузится, и всё несохранённое пропадёт.</string>
+    <string name="processes_consent">Всё сохранено</string>
+    <string name="processes_confirm_stop">Остановить</string>
+    <string name="processes_confirm_restart">Перезагрузить телефон</string>
+
+    <string name="processes_no_access">Root или Shizuku не отвечает. Подключите его снова в настройках.</string>
+    <string name="processes_not_opened">%1$s: отсюда не открыть</string>
+    <string name="processes_protected">Android не даёт остановить «%1$s»</string>
+    <string name="processes_refused">%1$s: система отказала (%2$s)</string>
+    <string name="processes_done_stopped">%1$s: остановлено</string>
+    <string name="processes_done_paused">%1$s: на паузе</string>
+    <string name="processes_done_resumed">%1$s: работает дальше</string>
+    <string name="processes_done_priority">%1$s: приоритет изменён</string>
+    <string name="processes_done_limited">%1$s: в фоне ограничено</string>
+    <string name="processes_done_allowed">%1$s: может работать в фоне</string>
+
+    <string name="processes_more_with_root">С root можно больше</string>
+    <string name="processes_more_than_shizuku">Shizuku останавливает приложения целиком. Root умеет ещё завершать отдельные процессы, ставить их на паузу, менять приоритет и показывать их работу с накопителем.</string>
+
+    <string name="processes_fact_disk">Диск сейчас</string>
+    <string name="processes_fact_age">Работает</string>
+    <string name="processes_fact_cpu_time">Время процессора</string>
+    <string name="processes_fact_threads">Потоки</string>
+    <string name="processes_fact_fair_memory">Память с долей общей (PSS)</string>
+    <string name="processes_fact_resident_memory">Всё в памяти (RSS)</string>
+    <string name="processes_fact_swapped">Выгружено</string>
+    <string name="processes_fact_read">Всего прочитано</string>
+    <string name="processes_fact_written">Всего записано</string>
+    <string name="processes_fact_files">Открытые файлы</string>
+    <string name="processes_fact_frozen">Заморожен Android</string>
+    <string name="processes_yes">Да</string>
+    <string name="processes_no">Нет</string>
+
+    <string name="processes_started_by">Кто запустил</string>
+    <string name="processes_has_started">Кого запустил</string>
+    <string name="processes_services">Службы</string>
+    <string name="processes_service_front">Работает с уведомлением</string>
+    <string name="processes_service_back">Работает в фоне</string>
+    <string name="processes_service_stop">Остановить %1$s</string>
+    <string name="processes_details">Подробности</string>
+    <string name="processes_command">Командная строка</string>
+    <string name="processes_program">Программа</string>
+    <string name="processes_security">SELinux</string>
+</resources>

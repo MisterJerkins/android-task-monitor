@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_settings">Настройки</string>
+    <string name="settings_search_settings">Поиск в настройках</string>
+    <string name="settings_nothing_found">Ничего не найдено</string>
+
+    <string name="settings_appearance">Оформление</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_about">О приложении</string>
+
+    <string name="settings_summary_of_two">%1$s, %2$s</string>
+    <string name="settings_theme_system_summary">Тема как в системе</string>
+    <string name="settings_theme_light_summary">Светлая тема</string>
+    <string name="settings_theme_dark_summary">Тёмная тема</string>
+    <string name="settings_dynamic_color_summary">цвета обоев</string>
+    <string name="settings_access">Root и Shizuku</string>
+    <string name="settings_root">Root</string>
+    <string name="settings_use_root">Использовать root</string>
+    <string name="settings_shizuku">Shizuku</string>
+    <string name="settings_use_shizuku">Использовать Shizuku</string>
+    <string name="settings_shizuku_missing">Shizuku — отдельное бесплатное приложение. Установите и запустите его, потом включите здесь.</string>
+    <string name="settings_shizuku_not_running">Shizuku установлен, но не запущен. Его нужно запускать после каждой перезагрузки телефона.</string>
+    <string name="settings_shizuku_too_old">Эта версия Shizuku слишком старая. Обновите её.</string>
+    <string name="settings_shizuku_incompatible">Shizuku %1$s пока не умеет это на вашей версии Android. Поищите обновление.</string>
+    <string name="settings_access_denied">В доступе отказано</string>
+    <string name="settings_access_denied_details">Разрешите это приложение там, где управляют доступом, и включите снова.</string>
+    <string name="settings_access_not_working">Пока не работает</string>
+    <string name="settings_access_no_answer">На вопрос о доступе никто не ответил. Включите снова и ответьте на него.</string>
+    <string name="settings_access_not_started">Доступ дан, но помощник не запустился. Попробуйте ещё раз или перезагрузите телефон.</string>
+    <string name="settings_access_unstable">Помощник останавливается сразу после запуска. Может помочь перезагрузка телефона.</string>
+    <string name="settings_open_manager">Открыть</string>
+
+    <string name="settings_preview">Предпросмотр цветов</string>
+
+    <string name="settings_theme">Тема</string>
+    <string name="settings_theme_system">Авто</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_pure_black">Чистый чёрный</string>
+    <string name="settings_pure_black_details">Бережёт заряд на экранах OLED</string>
+    <string name="settings_colors">Цвета</string>
+    <string name="settings_dynamic_color">Динамические цвета</string>
+    <string name="settings_dynamic_color_details">Цвета берутся из ваших обоев</string>
+    <string name="settings_dynamic_color_hidden">Этот телефон не сообщает приложениям цвета обоев.</string>
+    <string name="settings_dynamic_color_unavailable">На Android 12 и новее цвета можно брать и из обоев.</string>
+    <string name="settings_ready_schemes">Готовые цветовые схемы</string>
+    <string name="settings_own_color">Свой цвет</string>
+    <string name="settings_scheme_ocean">Океан</string>
+    <string name="settings_scheme_lagoon">Лагуна</string>
+    <string name="settings_scheme_forest">Лес</string>
+    <string name="settings_scheme_honey">Мёд</string>
+    <string name="settings_scheme_clay">Глина</string>
+    <string name="settings_scheme_rose">Роза</string>
+    <string name="settings_scheme_plum">Слива</string>
+    <string name="settings_scheme_iris">Ирис</string>
+    <string name="settings_hue">Оттенок</string>
+    <string name="settings_saturation">Насыщенность</string>
+    <string name="settings_percent">%1$d%%</string>
+    <string name="settings_hue_red">Красный</string>
+    <string name="settings_hue_orange">Оранжевый</string>
+    <string name="settings_hue_yellow">Жёлтый</string>
+    <string name="settings_hue_green">Зелёный</string>
+    <string name="settings_hue_teal">Бирюзовый</string>
+    <string name="settings_hue_blue">Синий</string>
+    <string name="settings_hue_purple">Фиолетовый</string>
+    <string name="settings_hue_pink">Розовый</string>
+    <string name="settings_color_code">Код цвета (HEX)</string>
+    <string name="settings_color_code_hint">Приложение само подберёт тона, чтобы текст хорошо читался</string>
+    <string name="settings_color_code_error">Введите 6 знаков: цифры и буквы от A до F</string>
+    <string name="settings_scheme_style">Характер цветов</string>
+    <string name="settings_style_calm">Спокойный</string>
+    <string name="settings_style_vibrant">Яркий</string>
+    <string name="settings_style_playful">Игривый</string>
+    <string name="settings_contrast">Контраст</string>
+    <string name="settings_contrast_standard">Обычный</string>
+    <string name="settings_contrast_medium">Средний</string>
+    <string name="settings_contrast_high">Высокий</string>
+    <string name="settings_motion">Движение</string>
+    <string name="settings_less_motion">Меньше движения</string>
+    <string name="settings_less_motion_details">Спокойные анимации без пружинок</string>
+
+    <string name="settings_language_system">Как в системе</string>
+    <string name="settings_language_system_details">Тот же язык, что и на устройстве</string>
+
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_app_license">Лицензия приложения</string>
+    <string name="settings_libraries">Открытые библиотеки</string>
+    <plurals name="settings_libraries_count">
+        <item quantity="one">Приложению помог %d проект</item>
+        <item quantity="few">Приложению помогли %d проекта</item>
+        <item quantity="many">Приложению помогли %d проектов</item>
+        <item quantity="other">Приложению помогли %d проекта</item>
+    </plurals>
+    <string name="settings_license_text">Текст лицензии</string>
+
+    <!-- Другие слова, которые могут набрать в поиске. -->
+    <string name="settings_words_theme">тёмная светлая ночная дневная режим системная яркость</string>
+    <string name="settings_words_pure_black">чёрная amoled oled тёмный фон батарея заряд</string>
+    <string name="settings_words_dynamic_color">material you обои обоев monet цвет</string>
+    <string name="settings_words_ready_schemes">палитра цвет океан лагуна лес мёд глина роза слива ирис</string>
+    <string name="settings_words_own_color">акцент палитра выбрать hex rgb оттенок насыщенность цвета</string>
+    <string name="settings_words_scheme_style">стиль спокойный яркий игривый палитра</string>
+    <string name="settings_words_contrast">читаемость зрение доступность чёткость</string>
+    <string name="settings_words_less_motion">анимация убрать отключить эффекты скорость</string>
+    <string name="settings_words_language">английский русский перевод english</string>
+    <string name="settings_words_libraries">лицензии авторы благодарности</string>
+
+    <string name="settings_monitoring">Наблюдение</string>
+    <string name="settings_speed">Скорость обновления</string>
+    <string name="settings_speed_high">Высокая</string>
+    <string name="settings_speed_normal">Обычная</string>
+    <string name="settings_speed_low">Низкая</string>
+    <string name="settings_speed_every_second">Цифры меняются каждую секунду. Самому приложению нужно больше процессора.</string>
+    <plurals name="settings_speed_details">
+        <item quantity="one">Цифры меняются каждую %d секунду. Приложение работает, только пока оно на экране.</item>
+        <item quantity="few">Цифры меняются каждые %d секунды. Приложение работает, только пока оно на экране.</item>
+        <item quantity="many">Цифры меняются каждые %d секунд. Приложение работает, только пока оно на экране.</item>
+        <item quantity="other">Цифры меняются каждые %d секунды. Приложение работает, только пока оно на экране.</item>
+    </plurals>
+    <string name="settings_list">Список процессов</string>
+    <string name="settings_groups">Собирать по приложениям</string>
+    <string name="settings_groups_details">У всех процессов приложения одна строка. Без этого каждый процесс стоит отдельно</string>
+    <string name="settings_words_groups">группы дерево плоский по отдельности подробно</string>
+    <string name="settings_ending">Остановка приложений</string>
+    <string name="settings_confirm_apps">Всегда спрашивать</string>
+    <string name="settings_confirm_apps_details">Перед остановкой частей системы приложение спросит в любом случае</string>
+    <string name="settings_speed_summary">Скорость: %1$s</string>
+
+    <string name="settings_access_summary">Процессы всего телефона</string>
+    <string name="settings_access_details">Android показывает приложению только его собственные процессы. Остальные открывает root или Shizuku. Без них приложение всё равно показывает память, батарею, сеть и время работы приложений.</string>
+    <string name="settings_root_details">Всё: нагрузка на процессор, память и накопитель от каждого процесса, завершение любого из них, приоритеты</string>
+    <string name="settings_root_missing">На этом телефоне нет root, и это нормально. Почти для всего хватит Shizuku.</string>
+    <string name="settings_shizuku_details">Процессы, их процессор и память, диск целых приложений, остановка приложений. Root не нужен</string>
+    <string name="settings_access_broken">Помощник запустился, но не отвечает на этом телефоне.</string>
+    <string name="settings_nothing_found_advice">Попробуйте другое слово, например цвет, скорость или язык.</string>
+    <string name="settings_words_root">su суперпользователь рут magisk kernelsu apatch процессы доступ</string>
+    <string name="settings_words_shizuku">adb шизуку процессы доступ без root</string>
+    <string name="settings_words_speed">частота интервал секунды быстрее медленнее батарея</string>
+    <string name="settings_words_confirm_apps">подтверждение вопрос предупреждение завершить остановить убить закрыть</string>
+    <string name="settings_preview_name">Музыка</string>
+    <string name="settings_preview_other_name">Камера</string>
+    <string name="settings_preview_state">На экране</string>
+    <string name="settings_preview_other_state">В фоне</string>
+</resources>

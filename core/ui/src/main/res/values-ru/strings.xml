@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_per_second">%1$s/с</string>
+    <string name="ui_gigahertz">%1$s ГГц</string>
+    <string name="ui_megahertz">%1$s МГц</string>
+    <string name="ui_watts">%1$s Вт</string>
+    <string name="ui_volts">%1$s В</string>
+    <string name="ui_amperes">%1$s А</string>
+    <string name="ui_milliamperes">%1$s мА</string>
+    <string name="ui_celsius">%1$s °C</string>
+    <string name="ui_days">%1$s д</string>
+    <string name="ui_hours">%1$s ч</string>
+    <string name="ui_minutes">%1$s мин</string>
+    <string name="ui_seconds">%1$s с</string>
+    <string name="ui_settings">Настройки</string>
+
+    <!-- Для чего нужна программа Android. Стоит рядом с её именем. -->
+    <string name="ui_kernel">Ядро Linux</string>
+    <string name="ui_other_user">пользователь %1$d</string>
+    <string name="ui_purpose_system_server">сердце Android</string>
+    <string name="ui_purpose_surfaceflinger">рисует экран</string>
+    <string name="ui_purpose_zygote">запускает приложения</string>
+    <string name="ui_purpose_init">первый процесс</string>
+    <string name="ui_purpose_audioserver">звук</string>
+    <string name="ui_purpose_cameraserver">камеры</string>
+    <string name="ui_purpose_media">видео и музыка</string>
+    <string name="ui_purpose_netd">сеть</string>
+    <string name="ui_purpose_vold">накопители и шифрование</string>
+    <string name="ui_purpose_installd">установка приложений</string>
+    <string name="ui_purpose_logd">журнал системы</string>
+    <string name="ui_purpose_lmkd">освобождает память</string>
+    <string name="ui_purpose_servicemanager">связывает части Android</string>
+    <string name="ui_purpose_adbd">отладка по USB</string>
+    <string name="ui_purpose_keystore">ключи и блокировка экрана</string>
+    <string name="ui_purpose_rild">мобильная сеть</string>
+    <string name="ui_purpose_wifi">Wi-Fi</string>
+    <string name="ui_purpose_webview">страницы внутри приложений</string>
+</resources>

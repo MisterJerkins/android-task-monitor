@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="startup_title">Startup</string>
+    <string name="startup_loading">Looking for apps</string>
+    <string name="startup_what">Apps that start with the phone</string>
+    <string name="startup_what_closed">Android calls these apps after every start. To turn them off here, connect root or Shizuku. A touch opens the settings of an app.</string>
+    <string name="startup_what_shizuku">Shizuku cannot turn off the start alone. The switch stops all work without a window, so messages of such an app may come late. Older apps may still start.</string>
+    <string name="startup_what_root">The switch turns off only the start. The app works as usual once you open it. Some apps turn themselves on again.</string>
+    <string name="startup_connect">Connect</string>
+    <string name="startup_maker">This phone has a list of its own</string>
+    <string name="startup_maker_details">The maker decides as well which apps may start by themselves. Other apps cannot see that list.</string>
+    <string name="startup_mine">My apps</string>
+    <string name="startup_system">System</string>
+    <string name="startup_empty">No such apps</string>
+    <string name="startup_on">Starts with the phone</string>
+    <string name="startup_off">Does not start</string>
+    <string name="startup_restore">Turn everything on again</string>
+    <string name="startup_turn_off">Turn off</string>
+    <string name="startup_ask_system">Turn off the start of “%1$s”?</string>
+    <string name="startup_ask_system_details">This is a part of the system. Alarms, calls or updates may stop working. You can turn it on again here.</string>
+    <string name="startup_done_on">%1$s will start with the phone</string>
+    <string name="startup_done_off">%1$s will not start with the phone</string>
+    <string name="startup_refused">%1$s: the system has refused (%2$s)</string>
+    <string name="startup_no_access">Root or Shizuku does not answer. Connect it again in the settings.</string>
+</resources>

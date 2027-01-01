@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- New versions of libraries are taken on purpose and not in the middle of other work. -->
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+    <issue id="GradleDependency" severity="ignore" />
+    <issue id="NewerVersionAvailable" severity="ignore" />
+    <!-- The icons of the base serve other apps too. -->
+    <issue id="UnusedResources">
+        <ignore path="**/base/designsystem/**" />
+    </issue>
+</lint>

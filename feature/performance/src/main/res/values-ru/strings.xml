@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="performance_title">Графики</string>
+    <string name="performance_pause">Остановить графики</string>
+    <string name="performance_resume">Продолжить</string>
+    <string name="performance_paused">Пауза</string>
+
+    <string name="performance_cpu">Процессор</string>
+    <string name="performance_memory">Память</string>
+    <string name="performance_disk">Диск</string>
+    <string name="performance_network">Сеть</string>
+    <string name="performance_gpu">Графика</string>
+    <string name="performance_battery">Батарея</string>
+
+    <string name="performance_part_of">%1$s из %2$s</string>
+    <string name="performance_active">Занят %1$s</string>
+    <string name="performance_sent">Отдача %1$s</string>
+    <string name="performance_chart">%1$s: сейчас %2$s</string>
+    <string name="performance_up_to">до %1$s</string>
+    <plurals name="performance_window">
+        <item quantity="one">%d секунда</item>
+        <item quantity="few">%d секунды</item>
+        <item quantity="many">%d секунд</item>
+        <item quantity="other">%d секунды</item>
+    </plurals>
+    <string name="performance_touch_hint">Коснитесь графика, чтобы увидеть, кто был занят тогда</string>
+    <string name="performance_to_present">К настоящему</string>
+    <string name="performance_top">Кто нагружает больше всех</string>
+
+    <string name="performance_hidden">Скрыто Android</string>
+    <string name="performance_load_hidden">Нагрузка неизвестна</string>
+    <string name="performance_closed">Часть данных скрыта</string>
+    <string name="performance_cpu_closed">Android не говорит приложениям нагрузку на процессор. Вместо неё график показывает скорость ядер.</string>
+    <string name="performance_disk_closed">Android не говорит приложениям, насколько занят накопитель.</string>
+    <string name="performance_gpu_closed">Этот телефон не сообщает нагрузку графического чипа.</string>
+    <string name="performance_connect">Подключить</string>
+
+    <string name="performance_core">Ядро %1$d</string>
+    <string name="performance_core_off">Выкл.</string>
+    <string name="performance_cores">Ядра</string>
+    <string name="performance_temperature">Температура</string>
+    <string name="performance_throttling">Тормозит от нагрева</string>
+    <string name="performance_throttling_none">Нет</string>
+    <string name="performance_throttling_light">Немного</string>
+    <string name="performance_throttling_strong">Сильно</string>
+    <string name="performance_uptime">Без перезагрузки</string>
+    <string name="performance_architecture">Архитектура</string>
+
+    <string name="performance_memory_programs">Программы</string>
+    <string name="performance_memory_compressed">Сжатая</string>
+    <string name="performance_memory_cached">Кеш файлов</string>
+    <string name="performance_memory_free">Свободно</string>
+    <string name="performance_memory_used">Занято</string>
+    <string name="performance_memory_available">Доступно</string>
+    <string name="performance_memory_total">Всего</string>
+    <string name="performance_memory_swapped">Выгружено</string>
+
+    <string name="performance_reading">Чтение</string>
+    <string name="performance_writing">Запись</string>
+    <string name="performance_active_time">Время работы</string>
+    <string name="performance_storage_free">Свободно</string>
+    <string name="performance_storage_total">Накопитель</string>
+
+    <string name="performance_down">Приём</string>
+    <string name="performance_up">Отдача</string>
+
+    <string name="performance_speed">Скорость</string>
+    <string name="performance_speed_limit">Наибольшая</string>
+    <string name="performance_driver">Драйвер</string>
+
+    <string name="performance_roughly">около %1$s</string>
+    <string name="performance_gpu_speed_only">Этот телефон не сообщает нагрузку графического чипа. Вместо неё график показывает его скорость.</string>
+    <string name="performance_power">Мощность</string>
+    <string name="performance_battery_state">Состояние</string>
+    <string name="performance_battery_charging">Заряжается</string>
+    <string name="performance_battery_discharging">Разряжается</string>
+    <string name="performance_battery_full">Заряжена</string>
+    <string name="performance_battery_not_charging">Не заряжается</string>
+    <string name="performance_battery_full_in">До полной</string>
+    <string name="performance_battery_current">Ток</string>
+    <string name="performance_battery_voltage">Напряжение</string>
+    <string name="performance_battery_health">Здоровье</string>
+    <string name="performance_battery_cycles">Полных зарядов</string>
+    <string name="performance_health_good">Хорошее</string>
+    <string name="performance_health_hot">Перегрета</string>
+    <string name="performance_health_cold">Слишком холодная</string>
+    <string name="performance_health_dead">Изношена</string>
+    <string name="performance_health_overvoltage">Напряжение слишком высокое</string>
+    <string name="performance_health_failed">Неисправна</string>
+</resources>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="performance_title">Performance</string>
+    <string name="performance_pause">Pause the charts</string>
+    <string name="performance_resume">Go on</string>
+    <string name="performance_paused">Paused</string>
+    <string name="performance_unknown" translatable="false">—</string>
+
+    <string name="performance_cpu">Processor</string>
+    <string name="performance_memory">Memory</string>
+    <string name="performance_disk">Disk</string>
+    <string name="performance_network">Network</string>
+    <string name="performance_gpu">Graphics</string>
+    <string name="performance_battery">Battery</string>
+
+    <string name="performance_part_of">%1$s of %2$s</string>
+    <string name="performance_active">Active %1$s</string>
+    <string name="performance_sent">Up %1$s</string>
+    <string name="performance_chart">%1$s now %2$s</string>
+    <string name="performance_up_to">up to %1$s</string>
+    <plurals name="performance_window">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <string name="performance_touch_hint">Touch the chart to see who was busy then</string>
+    <string name="performance_to_present">To the present</string>
+    <string name="performance_top">Who uses it most</string>
+
+    <string name="performance_hidden">Hidden by Android</string>
+    <string name="performance_load_hidden">The load is unknown</string>
+    <string name="performance_closed">A part is hidden</string>
+    <string name="performance_cpu_closed">Android does not tell apps the load of the processor. The chart shows the speed of its cores instead.</string>
+    <string name="performance_disk_closed">Android does not tell apps how busy the storage is.</string>
+    <string name="performance_gpu_closed">This phone does not tell the load of its graphics chip.</string>
+    <string name="performance_connect">Connect</string>
+
+    <string name="performance_core">Core %1$d</string>
+    <string name="performance_core_off">Off</string>
+    <string name="performance_cores">Cores</string>
+    <string name="performance_temperature">Temperature</string>
+    <string name="performance_throttling">Slowed by heat</string>
+    <string name="performance_throttling_none">No</string>
+    <string name="performance_throttling_light">A little</string>
+    <string name="performance_throttling_strong">Strongly</string>
+    <string name="performance_uptime">Uptime</string>
+    <string name="performance_architecture">Architecture</string>
+
+    <string name="performance_memory_programs">Programs</string>
+    <string name="performance_memory_compressed">Compressed</string>
+    <string name="performance_memory_cached">Cached files</string>
+    <string name="performance_memory_free">Free</string>
+    <string name="performance_memory_used">In use</string>
+    <string name="performance_memory_available">Available</string>
+    <string name="performance_memory_total">Total</string>
+    <string name="performance_memory_swapped">Swapped out</string>
+
+    <string name="performance_reading">Reading</string>
+    <string name="performance_writing">Writing</string>
+    <string name="performance_active_time">Active time</string>
+    <string name="performance_storage_free">Free space</string>
+    <string name="performance_storage_total">Storage</string>
+
+    <string name="performance_down">Down</string>
+    <string name="performance_up">Up</string>
+
+    <string name="performance_speed">Speed</string>
+    <string name="performance_speed_limit">Top speed</string>
+    <string name="performance_driver">Driver</string>
+
+    <string name="performance_roughly">about %1$s</string>
+    <string name="performance_gpu_speed_only">This phone does not tell the load of its graphics chip. The chart shows its speed instead.</string>
+    <string name="performance_power">Power</string>
+    <string name="performance_battery_state">State</string>
+    <string name="performance_battery_charging">Charging</string>
+    <string name="performance_battery_discharging">Discharging</string>
+    <string name="performance_battery_full">Full</string>
+    <string name="performance_battery_not_charging">Not charging</string>
+    <string name="performance_battery_full_in">Full in</string>
+    <string name="performance_battery_current">Current</string>
+    <string name="performance_battery_voltage">Voltage</string>
+    <string name="performance_battery_health">Health</string>
+    <string name="performance_battery_cycles">Full charges so far</string>
+    <string name="performance_health_good">Good</string>
+    <string name="performance_health_hot">Too hot</string>
+    <string name="performance_health_cold">Too cold</string>
+    <string name="performance_health_dead">Worn out</string>
+    <string name="performance_health_overvoltage">Voltage too high</string>
+    <string name="performance_health_failed">Has failed</string>
+</resources>

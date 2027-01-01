@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_title">History</string>
+    <string name="history_since">Since %1$s</string>
+    <string name="history_since_wifi">Since %1$s · traffic of Wi-Fi only</string>
+    <string name="history_today">Today</string>
+    <string name="history_week">7 days</string>
+    <string name="history_month">30 days</string>
+    <string name="history_by_time">Sort by time</string>
+    <string name="history_by_traffic">Sort by traffic</string>
+    <string name="history_traffic">Traffic %1$s</string>
+    <string name="history_time">On the screen %1$s</string>
+    <string name="history_loading">Reading the history</string>
+    <string name="history_empty">Nothing yet</string>
+    <string name="history_removed">Removed apps</string>
+    <string name="history_tethering">Shared with other devices</string>
+    <string name="history_system">Android</string>
+    <string name="history_unknown">Other apps</string>
+    <string name="history_access">How long and how much</string>
+    <string name="history_access_details">Android writes down how long every app was open and how much it has sent. Give Task Monitor “Usage access” to see it. Nothing leaves the phone.</string>
+    <string name="history_access_easy">Android writes down how long every app was open and how much it has sent. One touch opens it here. Nothing leaves the phone.</string>
+    <string name="history_open_settings">Open the settings</string>
+    <string name="history_allow">Show the history</string>
+</resources>
