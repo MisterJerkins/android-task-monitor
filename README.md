@@ -41,10 +41,10 @@ This is the first version. So far it has only run on an emulator, not on a real 
 ## Screenshots
 
 | Process | Memory | Disk | Battery |
-|---|---|---|---|
-| <img src="assets/process.png" alt="Process" width="200"> | <img src="assets/memory.png" alt="Memory" width="200"> | <img src="assets/disk.png" alt="Disk" width="200"> | <img src="assets/battery.png" alt="Battery" width="200"> |
+|:---:|:---:|:---:|:---:|
+| <img src="assets/process.png" alt="Process" width="180"> | <img src="assets/memory.png" alt="Memory" width="180"> | <img src="assets/disk.png" alt="Disk" width="180"> | <img src="assets/battery.png" alt="Battery" width="180"> |
 | **Traffic** | **Startup** | **Warning** | **Look** |
-| <img src="assets/traffic.png" alt="Traffic" width="200"> | <img src="assets/startup.png" alt="Startup" width="200"> | <img src="assets/warning.png" alt="Warning" width="200"> | <img src="assets/look.png" alt="Look" width="200"> |
+| <img src="assets/traffic.png" alt="Traffic" width="180"> | <img src="assets/startup.png" alt="Startup" width="180"> | <img src="assets/warning.png" alt="Warning" width="180"> | <img src="assets/look.png" alt="Look" width="180"> |
 
 ## Install
 
@@ -73,6 +73,11 @@ cd android-task-monitor
 The folder `base` is a submodule with the design and the build setup that my apps share, so the ZIP from the green button is not enough.
 
 `./gradlew ktlint` checks the code style. `:app:assembleRelease` signs with the debug key unless `local.properties` has `signing.file`, `signing.alias` and `signing.password`.
+
+## Other apps
+
+- [File Manager](https://github.com/MisterJerkins/android-file-manager), a two-panel file manager like MT Manager
+- [Device Info](https://github.com/MisterJerkins/android-device-info), hardware and system info like AIDA64
 
 ## License
 
